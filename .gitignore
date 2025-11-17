@@ -1,0 +1,26 @@
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Virtual environment
+venv/
+env/
+*.env
+.venv/
+
+# OS-specific files
+.DS_Store
+Thumbs.db
+
+# Data files (assuming they are provided via .zip)
+data/
+face_data/
+
+# Output files
+
+# Submission PDF (if generated from the notebook)
